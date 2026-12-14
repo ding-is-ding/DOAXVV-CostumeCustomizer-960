@@ -32,6 +32,6 @@ This independent project has no official affiliation with the original authors, 
 
 ## Distribution
 
-The repository contains the expansion builder, checksums, new page labels and documentation. Users supply their own framework. Generated `INSTALL` folders contain modified framework files and copies of the original slot templates. Generated `RESTORE-480.zip` files contain original framework files.
+The source tree contains the expansion builder, checksums, new page labels and documentation. The full release ZIP includes a modified copy of the v2.5.2 framework with 960 placeholder folders. The upgrade includes only the changed framework files, additional labels, slots 481–960 and a five-file backup. The separate `CostumeCostumiser.zip` is the unmodified reference archive supplied to this project, without numbered folders.
 
-Keep those outputs local unless you have permission to redistribute them. No licence for the original framework, game assets or third-party packs is granted here.
+The full and original downloads include KuroKaze78’s unmodified updater and supporting DLL. The expansion adds no new executable. The original framework, game assets and third-party packs remain subject to their respective creators’ terms. This project grants no additional rights to those materials.

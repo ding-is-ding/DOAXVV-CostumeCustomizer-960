@@ -2,6 +2,12 @@
 
 [Back to the README](../README.md) · [Credits](../CREDITS.md)
 
+## Using the release ZIPs
+
+See the [drag-and-drop downloads](../README.md#download-and-install) for the full install and the upgrade. Both use a top-level `Mods` folder. Follow the included `START-HERE.txt`. The `INSTALL` folder described below applies only to a local build. If you installed a release ZIP, skip to the [first in-game test](#first-in-game-test).
+
+To remove a fresh installation, close the game and move just `Mods/Costumes/CostumeCustomizer` outside the game. Keep any packs you added. To reverse an upgrade, follow the [480-slot rollback steps](#roll-back-to-480-slots).
+
 ## Compatibility checks
 
 Use the 20-page, 480-slot version of [Costume Customizer v2.5.2](https://www.loverslab.com/files/file/7305-costume-customizer-framework-mod-v252-2282023/). Test your existing F3 menu before changing anything. The standard folder ends in `Mods\Costumes\CostumeCustomizer`. Keep that name and location because the framework uses those paths internally.
@@ -17,12 +23,32 @@ The builder compares SHA-256 hashes in [checksums.txt](../checksums.txt) against
 | Slot already exists | Inspect it. If the expansion is already installed, skip installation. Never overwrite a pack to make this check pass. |
 | Output folder already exists | Move the old output outside the project, including its restore ZIP, before building again. |
 
-## Install the generated files
+## Before you start
 
-1. Follow the [build instructions](../README.md#build-and-install). The script creates `CC960-output` beside `build.py`. It makes no changes to the source installation.
-2. Close DOAXVV and keep backups outside `Mods`. Back up the five files below and the game’s `d3dx_user.ini` if present. Keep `RESTORE-480.zip` with the backups.
-3. Copy everything **inside** `INSTALL` into the existing CostumeCustomizer folder. Merge the shared directory. If Windows asks to replace a file inside any numbered folder, cancel the copy and inspect that folder.
-4. Verify that `481\Common.ini` and `960\Marie.ini` sit directly under the existing CostumeCustomizer directory. An extra `INSTALL` or `CostumeCustomizer` layer will break the paths.
+- Use a working **480-slot** installation of Costume Customizer v2.5.2 with 3DMigoto. Confirm that F3 opens the clothing menu with Takao or Dewa equipped.
+- Check that folders `481`–`960` are unused. Keep any previous builds and backups outside `Mods`.
+- For a local build, install [Python 3](https://www.python.org/downloads/windows/) with the Windows launcher. The script uses only the standard library.
+
+The repository contains a builder and 20 new page labels. It reads the matching framework files on your computer and writes a separate patch folder. It never runs the game or the pack updater.
+
+## Build and install
+
+**Already have an `INSTALL` folder and `RESTORE-480.zip`?** Skip to step 3.
+
+1. Close DOAXVV. Download the repository using **Code → Download ZIP** and extract it outside the game. Open a terminal in the folder containing `build.py`.
+2. Run the command below with your actual CostumeCustomizer path. The target is the folder containing `Menu.ini`. Wait for **Build complete** and open `CC960-output`.
+
+   ```powershell
+   py -3 build.py "C:\Games\DOAX-VenusVacation\Mods\Costumes\CostumeCustomizer"
+   ```
+
+3. Close the game if it is running. Back up `Common.ini`, `Honoka.ini`, `Marie.ini`, `Menu.ini` and `update.bat` outside `Mods`. Keep the restore ZIP there too. Back up `d3dx_user.ini` from the game folder if present.
+4. Copy **the contents of `INSTALL`** into `Mods\Costumes\CostumeCustomizer`. Merge `shared` and replace only the five files above. **Stop if Windows asks to replace a numbered pack file.** You can leave `update.bat` alone during installation.
+5. Check that `CostumeCustomizer\481\Common.ini` exists. Launch the game, open **F3** on the first page and press **Ctrl+J**. Look for **481–504** at the bottom of the menu.
+
+If the builder reports a mismatch, see the [compatibility checks](#compatibility-checks). It accepts the exact framework files used for this build. Other releases and customised INIs can differ even when they show the same version.
+
+## Changes to the framework
 
 | Files | Change |
 | --- | --- |

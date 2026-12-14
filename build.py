@@ -139,7 +139,7 @@ def build(folder):
             name = body + ".ini"
             (target / name).write_bytes(original["DISABLED template/" + name])
     print(f"Build complete. Your installation is unchanged.\nOutput: {OUTPUT}")
-    print("Follow the installation steps in README.md. Keep RESTORE-480.zip outside Mods.")
+    print("Follow the local build steps in docs/GUIDE.md. Keep RESTORE-480.zip outside Mods.")
 
 
 if __name__ == "__main__":
