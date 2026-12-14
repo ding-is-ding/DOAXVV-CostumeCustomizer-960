@@ -1,12 +1,27 @@
-# Costume Customizer 960 for DOAXVV
+<h1 align="center">Costume Customizer 960</h1>
 
-**960 mod-pack slots · 40 pages · 24 positions per page**
+<p align="center">
+  <strong>Dead or Alive Xtreme Venus Vacation</strong><br>
+  960 mod-pack slots &nbsp;·&nbsp; 40 pages &nbsp;·&nbsp; 24 slots per page
+</p>
 
-This unofficial expansion doubles the capacity of [KuroKaze78’s Costume Customizer v2.5.2 on LoversLab](https://www.loverslab.com/files/file/7305-costume-customizer-framework-mod-v252-2282023/) for *Dead or Alive Xtreme Venus Vacation*. The extra slots are empty, ready for your own packs.
+<p align="center">
+  <a href="#download-and-install"><strong>Download</strong></a> &nbsp;·&nbsp;
+  <a href="#costume-gallery">Gallery</a> &nbsp;·&nbsp;
+  <a href="#controls">Controls</a> &nbsp;·&nbsp;
+  <a href="#virustotal-scan-results">VirusTotal</a> &nbsp;·&nbsp;
+  <a href="#credits">Credits</a>
+</p>
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/ding-is-ding/DOAXVV-CostumeCustomizer-960/main/docs/screenshots/poolside.webp"><img src="docs/screenshots/poolside.webp" width="100%" alt="DOAXVV poolside screenshot with a character on a blue inflatable lounger"></a>
+</p>
+
+This unofficial expansion doubles the capacity of [KuroKaze78’s Costume Customizer v2.5.2 on LoversLab](https://www.loverslab.com/files/file/7305-costume-customizer-framework-mod-v252-2282023/). Open the clothing menu with <kbd>F3</kbd> and press <kbd>Ctrl</kbd> + <kbd>J</kbd> to jump between the original and expanded pages.
 
 ## Download and install
 
-**Choose one ZIP.** Both include the folder structure. You need a working DOAXVV 3DMigoto setup. You can skip Python and `update.bat` for both downloads.
+**Choose one ZIP.** Both include the folder structure. Costume packs are installed separately. You need a working DOAXVV 3DMigoto setup. You can skip Python and `update.bat` for both downloads.
 
 | Your setup | Download | What it contains |
 | --- | --- | --- |
@@ -26,6 +41,19 @@ The original archive is the unmodified reference copy without numbered folders. 
 
 > [!NOTE]
 > **Preview build.** Offline checks passed for Common, Honoka and Marie across all 11 categories. In-game behaviour, performance and third-party mod managers still need testing.
+
+## Costume gallery
+
+<table>
+  <tr>
+    <td width="39.75%" align="center" valign="middle"><a href="https://raw.githubusercontent.com/ding-is-ding/DOAXVV-CostumeCustomizer-960/main/docs/screenshots/sunset.webp"><img src="docs/screenshots/sunset.webp" width="100%" alt="Sunset portrait with a red lifeguard swimsuit and whistle"></a></td>
+    <td width="60.25%" align="center" valign="middle"><a href="https://raw.githubusercontent.com/ding-is-ding/DOAXVV-CostumeCustomizer-960/main/docs/screenshots/handheld.webp"><img src="docs/screenshots/handheld.webp" width="100%" alt="Playing a handheld console in a resort room"></a><br><a href="https://raw.githubusercontent.com/ding-is-ding/DOAXVV-CostumeCustomizer-960/main/docs/screenshots/moonlight.webp"><img src="docs/screenshots/moonlight.webp" width="100%" alt="Black and gold costume on the beach at night"></a></td>
+  </tr>
+</table>
+
+<p align="center"><em>In-game screenshots from DOAXVV. Select any image to open it at full size.</em></p>
+
+The outfits shown are examples. CC960 adds empty slots for your own compatible packs. [Try your first pack in slot 481](#try-a-pack-in-slot-481).
 
 ## VirusTotal scan results
 
