@@ -1,4 +1,4 @@
-<h1 align="center">Costume Customizer 960</h1>
+<h1 align="center">Costume Customizer 960 Slots</h1>
 
 <p align="center">
   <strong>Dead or Alive Xtreme Venus Vacation</strong><br>
