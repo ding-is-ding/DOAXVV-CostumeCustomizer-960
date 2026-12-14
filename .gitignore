@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.zip
+*.ini
+*.bat
+*.exe
+*.dll
+*.log
+INSTALL/
+Mods/
+CostumeCustomizer/
+CC960-output*/
+.DS_Store
+Thumbs.db
