@@ -27,6 +27,18 @@ The original archive is the unmodified reference copy without numbered folders. 
 > [!NOTE]
 > **Preview build.** Offline checks passed for Common, Honoka and Marie across all 11 categories. In-game behaviour, performance and third-party mod managers still need testing.
 
+## VirusTotal scan results
+
+On 15 December 2026 (Sydney time), no reporting vendor flagged any of the three **v0.1.0-preview** release ZIPs. Each report links to the exact archive by SHA-256.
+
+| Release file | Vendors that flagged the ZIP | VirusTotal |
+| --- | ---: | --- |
+| `CC960-Full-Install.zip` | **0 / 65** | [View report](https://www.virustotal.com/gui/file/ca82b4a9cdf06798c4c10077af9d69e153a9320d8634554fa86358af303def82/detection) |
+| `CC960-Upgrade-from-480.zip` | **0 / 64** | [View report](https://www.virustotal.com/gui/file/abfeaba1f71c4662340efc38326b781192f2478a1d918a36cad699b0323dbd26/detection) |
+| `CostumeCostumiser.zip` | **0 / 67** | [View report](https://www.virustotal.com/gui/file/2defbb52ec1af823ba4121b874b0d2538dc76e1fb960dc0c7797be8710069208/detection) |
+
+One additional engine timed out on the full install. These results cover the ZIPs and do not establish that every file inside was scanned or is safe. Verdicts can change. You can [compare your download’s SHA-256](https://github.com/ding-is-ding/DOAXVV-CostumeCustomizer-960/releases/download/v0.1.0-preview/SHA256SUMS.txt) with the published checksums.
+
 ## Controls
 
 | With the clothing menu open | Result |
